@@ -1,0 +1,6 @@
+
+## 3. requirements.txt
+```txt
+# 基础版本无需第三方依赖
+# 后续接入大模型 API 时可添加：
+# requests
